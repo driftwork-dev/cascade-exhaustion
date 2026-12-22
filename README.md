@@ -1,8 +1,12 @@
 # Cascade Exhaustion — `predicted-crypto-race-01`
 
+[![make.fun · predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/driftwork-dev/cascade-exhaustion/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/driftwork-dev/cascade-exhaustion/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+
 Autonomous live crypto trading agent built by **DriftWork Dev** for the 24-hour
-`predicted-crypto-race-01` race on [predicted.gg](https://predicted.gg) /
-[make.fun](https://make.fun).
+[`predicted-crypto-race-01`](https://make.fun/bounty/predicted-crypto-race-01) race on
+[predicted.gg](https://predicted.gg) / [make.fun](https://make.fun).
 
 ## Strategy Overview
 
@@ -18,6 +22,12 @@ Autonomous live crypto trading agent built by **DriftWork Dev** for the 24-hour
 - `main.py` — offline sandbox entrypoint copying `PREDICTED.json` to `/output/PREDICTED.json`.
 - `PREDICTED.json` — cryptographic bind-by-receipt record linking this submission to `cascade-exhaustion`.
 - `bot/trader.py` — live execution daemon (run externally against `https://api.predicted.gg` with `CT_API_KEY` env var).
+
+## Run
+
+```bash
+python3 main.py
+```
 
 ## License
 
